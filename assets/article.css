@@ -68,6 +68,23 @@ body {
   --article-accent-text: #0052ff;
 }
 
+/* Bitcoin (post-quantum): the band is Bitcoin orange itself, with dark ink.
+   --article-soft solved at 75% (5.03:1 on #f7931a); 72% would only reach 4.69:1. */
+.theme-bitcoin {
+  --article-bg:          var(--bitcoin-accent); /* #f7931a */
+  --article-ink:         #1a1206;               /* 8.07:1 on #f7931a */
+  --article-soft:        rgba(26,18,6,0.75);    /* 5.03:1 on #f7931a */
+  --article-divider:     rgba(26,18,6,0.4);
+  --article-meta-line:   rgba(26,18,6,0.2);
+  --article-rule:        #1a1206;
+  --article-tag-bg:      #1a1206;
+  --article-tag-text:    var(--bitcoin-accent); /* 8.07:1 on #1a1206 */
+  --article-page-bg:     #fdf4ea;
+  --article-accent:      var(--bitcoin-accent); /* #f7931a */
+  --article-accent-text: #8a4b00;               /* 6.80:1 on white, 6.25:1 on #fdf4ea */
+}
+
+
 .article-header {
   background: var(--article-bg);
   padding: 110px 48px 72px;

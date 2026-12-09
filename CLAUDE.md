@@ -536,6 +536,18 @@ on-chain transparency for agentic transactions." was cut from the body (it sat b
 site (Solstice Staking's own venture card, which names the company but not USX, is unaffected and
 stays).
 
+**`blog/satoshi-is-back-at-work.html`, "Satoshi is back at work."**, dated **9 December 2026**,
+category "Bitcoin & post-quantum", `.theme-bitcoin` (Bitcoin orange `#f7931a` band, dark ink, see
+"Per-article colour themes"). Written by Claude on the owner's brief (not his verbatim text, so the
+site's content rules apply). A sequel to the Kaspa article: the December 2026 post-quantum push
+(US agencies' 2 Dec statement, nine Bitcoin developers' 3 Dec statement, Adam Back's 8 Dec SHRINCS
+post) read as a sign that Back is Satoshi, **framed explicitly as the owner's reading, with Back's
+denial and the April 2026 NYT/Carreyrou investigation stated** — keep both if the copy is edited;
+then Michael Sutton's experimental Kaspa post-quantum vault (KOC: 2,080-byte BLAKE3 signatures, no
+hard fork, unaudited). Seven numbered sources at the foot. It replaced `energy-currency.html` on the
+home page's three-card Writing grid (still listed on `blog/index.html`) and is now the blog's
+featured card. LinkedIn/X versions were drafted outside the repo.
+
 **`blog/satoshi-is-working-on-kaspa.html`, "Satoshi is working on Kaspa now."**, dated
 **8 November 2024**. Category/eyebrow: "Bitcoin & proof of work". The copy is the owner's, supplied
 verbatim as a source Markdown file and converted to HTML syntax only, no wording changes: it argues
@@ -646,6 +658,7 @@ theme, only new colours.
 | `.theme-kaspa` | Satoshi is working on Kaspa now. | `#70c7ba` (Kaspa brand teal, full strength) | `#0f2e2a` (dark teal ink) | `#176055` | `#0f2e2a` / `#70c7ba` | `#f5faf9` |
 | `.theme-energy` | Energy currency. | `#eadfc8` (aged paper, not solid amber — see below) | `#1b130a` (near-black ink) | `#7a4e0a` (dark amber) | `#1b130a` / `#e8a317` | `#f3ebdd` |
 | `.theme-armstrong` | Did Brian Armstrong... | `#0052ff` (Coinbase blue, full strength) | `#ffffff` | `#ffffff` | `#ffffff` / `#0052ff` | `#eaf1ff` |
+| `.theme-bitcoin` | Satoshi is back at work. | `#f7931a` (Bitcoin orange, full strength) | `#1a1206` | `#1a1206` | `#1a1206` / `#f7931a` | `#fdf4ea` |
 
 `--article-accent`/`--article-accent-text` (the body-area tokens, unchanged by the header rework):
 Kaspa `#70c7ba`/`#176055`, energy `#e8a317`/`#7a4e0a`, Armstrong `#0052ff`/`#0052ff`.

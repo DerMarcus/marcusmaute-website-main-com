@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Satoshi is back at work. — Marcus Maute</title>
+<meta name="description" content="The quantum question has given Bitcoin a reason to move for the first time since Taproot, and Adam Back is the one drawing the plan. Meanwhile Kaspa already has a working post-quantum vault.">
+<link rel="canonical" href="https://www.marcusmaute.com/blog/satoshi-is-back-at-work.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Satoshi is back at work. — Marcus Maute">
+<meta property="og:description" content="The quantum question has given Bitcoin a reason to move for the first time since Taproot, and Adam Back is the one drawing the plan. Meanwhile Kaspa already has a working post-quantum vault.">
+<meta property="og:url" content="https://www.marcusmaute.com/blog/satoshi-is-back-at-work.html">
+<meta property="og:image" content="https://www.marcusmaute.com/assets/img/blog/lugano-satoshi-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/article.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Satoshi is back at work.",
+  "description": "The quantum question has given Bitcoin a reason to move for the first time since Taproot, and Adam Back is the one drawing the plan. Meanwhile Kaspa already has a working post-quantum vault.",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "author": { "@type": "Person", "name": "Marcus Maute", "url": "https://www.marcusmaute.com/" },
+  "publisher": { "@type": "Person", "name": "Marcus Maute" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.marcusmaute.com/blog/satoshi-is-back-at-work.html" },
+  "image": "https://www.marcusmaute.com/assets/img/blog/lugano-satoshi-og.jpg",
+  "articleSection": "Bitcoin & post-quantum",
+  "url": "https://www.marcusmaute.com/blog/satoshi-is-back-at-work.html"
+}
+</script>
+<style>
+.sig-table-wrap { overflow-x: auto; margin: 28px 0 36px; }
+.sig-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 460px; }
+.sig-table th, .sig-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.sig-table th {
+  font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim);
+}
+.sig-table td:first-child { font-weight: 600; white-space: nowrap; }
+.sig-table tr.next td { color: var(--article-accent-text); font-weight: 600; }
+.sig-table-cap {
+  font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin-top: 10px;
+}
+.closing-line {
+  border-left: 4px solid var(--article-accent);
+  background: var(--bg);
+  padding: 28px 30px;
+  margin: 44px 0 8px;
+  border-radius: 0 var(--r) var(--r) 0;
+}
+.closing-line p {
+  font-size: 24px; font-weight: 700; font-style: italic;
+  color: var(--article-accent-text); line-height: 1.4; margin: 0;
+}
+.fn { font-size: 0.7em; }
+.fn a { color: var(--article-accent-text); text-decoration: none; }
+.fn a:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .closing-line { padding: 22px 22px; }
+  .closing-line p { font-size: 20px; }
+}
+</style>
+<link rel="alternate" type="text/markdown" href="../marcus-maute.md" title="Marcus Maute, in Markdown">
+</head>
+<body class="theme-bitcoin">
+<div class="site-frame">
+
+<nav class="nav">
+  <a href="../index.html" class="nav-logo"><span class="logo-thin">MARCUS</span><span class="logo-bold">MAUTE</span></a>
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <a href="../agentic-finance/index.html">Agentic Finance</a>
+    <a href="../blog/index.html" class="active">Writing</a>
+    <a href="../about/index.html">About</a>
+    <div class="mode-toggle" role="group" aria-label="Audience mode">
+      <button type="button" data-mode="human" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span>Human</span></button>
+      <button type="button" data-mode="agent" aria-pressed="false"><span class="prompt" aria-hidden="true">&gt;_</span><span>Agent</span></button>
+    </div>
+  </div>
+  <button class="nav-burger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <div class="mode-toggle mode-toggle-mobile" role="group" aria-label="Audience mode">
+    <button type="button" data-mode="human" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span>Human</span></button>
+    <button type="button" data-mode="agent" aria-pressed="false"><span class="prompt" aria-hidden="true">&gt;_</span><span>Agent</span></button>
+  </div>
+  <a href="../index.html">Home</a>
+  <a href="../agentic-finance/index.html">Agentic Finance</a>
+  <a href="../blog/index.html">Writing</a>
+  <a href="../about/index.html">About</a>
+</div>
+<main id="human-view">
+
+<div class="article-header">
+  <div class="article-header-inner">
+    <div class="article-breadcrumb">
+      <a href="../index.html">Home</a><span class="sep">/</span>
+      <a href="../blog/index.html">Writing</a><span class="sep">/</span>
+      <a href="#">This article</a>
+    </div>
+    <div class="article-tag">Bitcoin &amp; post-quantum</div>
+    <h1 class="article-h1">Satoshi is<br>back at work.</h1>
+    <p class="article-lead">For the first time since Taproot, Bitcoin has a reason to move. The man drawing the plan is the one I think started it all. On Kaspa, meanwhile, the work never stopped.</p>
+    <div class="article-meta">
+      <div class="article-meta-item"><strong>Marcus Maute</strong></div>
+      <div class="article-meta-item"><strong>9 December 2026</strong></div>
+      <div class="article-meta-item"><strong>5 min</strong> read</div>
+    </div>
+  </div>
+</div>
+
+<div class="article-body-wrap">
+<div class="article-body">
+
+<p>Two years ago I wrote that <a href="satoshi-is-working-on-kaspa.html">Satoshi was working on Kaspa</a>. Bitcoin had stopped shipping, and the building had moved somewhere faster. I meant it as a reading of where the work was happening.</p>
+
+<p>This month the work came back to Bitcoin. The quantum question, sharpened by artificial intelligence, has given Bitcoin its first real reason to change since 2021. And the person setting out how it should change, in public, with a date attached, is Adam Back.</p>
+
+<h2>One week in December</h2>
+
+<p>On 2 December, US agencies said frontier AI companies had disclosed findings affecting some of the cryptography in use today. They judged the threat neither immediate nor widespread, named no algorithm, and the NSA still told national-security system owners to speed up their post-quantum migration.<sup class="fn"><a href="#src1">[1]</a></sup> No public research has shown a practical attack on secp256k1, the curve behind Bitcoin's keys. The calendar moved anyway.</p>
+
+<p>On 3 December, nine Bitcoin developers, among them Pieter Wuille, Matt Corallo, Jonas Nick and Tim Ruffing, made post-quantum signatures their top priority, with draft proposals due by the end of January 2027: a signature scheme, a way to use it in Bitcoin Script, and at least one new output type.<sup class="fn"><a href="#src2">[2]</a></sup> The Bitcoin Security Consortium, whose members include BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said it would help fund, review and test the work. The same day, Blockstream Research opened a public challenge for smaller hash-based signatures.</p>
+
+<p>On 8 December, Back laid out the whole arc on X. Bitcoin's signatures have changed three times already, and he named the fourth.<sup class="fn"><a href="#src3">[3]</a></sup></p>
+
+<div class="sig-table-wrap">
+<table class="sig-table">
+  <thead><tr><th>Year</th><th>Upgrade</th><th>What it gave Bitcoin</th></tr></thead>
+  <tbody>
+    <tr><td>2012</td><td>P2SH</td><td>Spending rules hidden behind a hash until used</td></tr>
+    <tr><td>2017</td><td>SegWit (P2WSH)</td><td>Signatures moved out of the transaction body</td></tr>
+    <tr><td>2021</td><td>Schnorr and Taproot</td><td>Key aggregation (MuSig, FROST), better security proofs</td></tr>
+    <tr class="next"><td>~2028</td><td>SHRINCS</td><td>Hash-based, post-quantum signatures, with opt-in retirement of elliptic curves</td></tr>
+  </tbody>
+</table>
+<div class="sig-table-cap">Bitcoin's signature upgrades, as Adam Back listed them on 8 December 2026. The 2028 date is his estimate, not a schedule.</div>
+</div>
+
+<p>SHRINCS comes out of Blockstream Research, from Jonas Nick and Mikhail Kudinov. It pairs a compact stateful signature, as small as 548 bytes, with a stateless fallback for when the state is lost. For comparison, the standardised SLH-DSA-128s signature is 7,856 bytes. Back called it a "Post-Quantum and AI robust signature, with opt-in ECC deprecation", and suggested it could arrive as a Taproot v2 style soft fork.</p>
+
+<h2>Why I think this is Satoshi</h2>
+
+<p>Adam Back invented Hashcash in 1997, the proof-of-work scheme the Bitcoin white paper cites. He was one of the first people Satoshi wrote to, in August 2008, before the paper was public. In April 2026 John Carreyrou's New York Times investigation argued he is the most likely person behind the name.<sup class="fn"><a href="#src4">[4]</a></sup> Back denied it, and put the parallels down to coincidence and confirmation bias. He has every right to. I am offering a reading, not proof.</p>
+
+<p>My reading rests on what he does rather than how he writes.</p>
+
+<p>In 2010, on the Bitcoin forum, Satoshi described what to do if the cryptography ever weakened: if it fails gradually, move to something new in an orderly way; if it breaks suddenly, agree on the honest history and carry on from there. That is the plan now on the table. Opt-in, orderly, the old curve retired only once the new path exists.</p>
+
+<p>Satoshi also built the one part of Bitcoin that was quantum-prudent from the first day. Addresses are hashes of public keys, so a key that has never spent stays hidden behind a hash. Mining is a hash race. The defence Back now proposes is hash-based too. The man who invented Hashcash is defending Bitcoin with hashes.</p>
+
+<p>And there is the timing. For years Back has said the quantum threat is decades away, and on 7 December he mocked chains selling the fear: "PQ/AI risk, buy my shitcoin."<sup class="fn"><a href="#src5">[5]</a></sup> Yet he is the one who put a year on the replacement. That is how a founder behaves: no panic, no marketing, and a fix for the foundation when nobody else can agree on one.</p>
+
+<h2>On Kaspa, the work never stopped</h2>
+
+<p>Back's jab at altcoins is fair against marketing. It misses Kaspa, which answered with code.</p>
+
+<p>Kaspa's Toccata hard fork activated on 30 June 2026 and put covenants and zero-knowledge verification on the base layer, the covenants Bitcoin has debated for years.<sup class="fn"><a href="#src6">[6]</a></sup> Michael Sutton, one of Kaspa's core developers, has now used them to publish the Kaspa One-Time Signature Chain, an experimental post-quantum vault.<sup class="fn"><a href="#src7">[7]</a></sup></p>
+
+<ul>
+<li><strong>Hash-based.</strong> Each payment carries a 2,080-byte signature built on BLAKE3. Forging one would mean breaking the hash function.</li>
+<li><strong>One key, one spend.</strong> The vault moves to a fresh key after every payment, enforced by the covenant itself.</li>
+<li><strong>No hard fork.</strong> It runs on the covenants already live on mainnet.</li>
+<li><strong>Small enough to use.</strong> Its spend script is about a quarter the size of a packed Lamport benchmark, and 26 vault payments fit in an otherwise empty block, at ten blocks a second.</li>
+</ul>
+
+<p>Ori Newman and other contributors are testing hash-based protection for the commitments nodes use to track unspent coins. Sutton is clear about the limits: the vault is opt-in, unaudited, and Kaspa as a whole is not yet quantum resistant. Bitcoin's developers are drafting proposals for January; Kaspa has a working prototype on its main network. That is what covenants on the base layer buy you.</p>
+
+<h2>Two machines, one idea</h2>
+
+<p>In <a href="energy-currency.html">Energy currency</a> I wrote that money has to be hard to earn, limited in supply and easy to verify. The quantum question adds a fourth: it has to stay verifiable after the mathematics underneath it changes. Bitcoin will meet it slowly, by consensus, the way gold should. Kaspa will meet it fast, the way a machine should.</p>
+
+<p>It matters beyond either chain. In the <a href="https://www.agenticfinancereport.com/" target="_blank" rel="noopener">Agentic Finance Report</a> I argued that before software is allowed to act on capital, the rail has to settle finally and the agent has to be identifiable as acting for someone. Both rest on signatures. If agents are going to hold and move money at machine speed, the keys they sign with have to outlast the machines that will one day try to break them.</p>
+
+<div class="closing-line">
+  <p>Satoshi is back at work. On Kaspa, the work never stopped.</p>
+</div>
+
+<h2 id="sources">Sources</h2>
+
+<ol>
+<li id="src1">Ethereum Institutional, 'Ethereum and the post-quantum, post-AI shift: what institutions need to know', 8 December 2026. <a href="https://ethereuminstitutional.org/insights/the-post-pqai-shift" target="_blank" rel="noopener">ethereuminstitutional.org</a></li>
+<li id="src2">Bitcoin Magazine, 'Bitcoin developers make post-quantum signatures top priority', December 2026. <a href="https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures" target="_blank" rel="noopener">bitcoinmagazine.com</a></li>
+<li id="src3">The Crypto Times, 'Adam Back eyes 2028 Bitcoin upgrade with quantum-safe SHRINCS', 8 December 2026. <a href="https://www.cryptotimes.io/2026/12/08/adam-back-eyes-2028-bitcoin-upgrade-with-quantum-safe-shrincs/" target="_blank" rel="noopener">cryptotimes.io</a></li>
+<li id="src4">CoinDesk, 'Adam Back denies he's Satoshi Nakamoto after NYT report', 8 April 2026. <a href="https://www.coindesk.com/markets/2026/04/08/adam-back-denies-he-s-satoshi-nakamoto-after-nyt-report-claims-he-s-bitcoin-s-creator" target="_blank" rel="noopener">coindesk.com</a></li>
+<li id="src5">crypto.news, 'Adam Back slams altcoins for exploiting AI and quantum fears', December 2026. <a href="https://crypto.news/adam-back-slams-altcoins-bitcoin-quantum-ai-fears/" target="_blank" rel="noopener">crypto.news</a></li>
+<li id="src6">M. Sutton, 'Kaspa Covenants++ "Toccata" hard-fork outlook'. <a href="https://medium.com/@michaelsuttonil/kaspa-covenants-toccata-hard-fork-outlook-a4d81a40900c" target="_blank" rel="noopener">medium.com</a></li>
+<li id="src7">M. Sutton, Kaspa OTS Chain (KOC), experimental. <a href="https://github.com/michaelsutton/kaspa-ots-chain" target="_blank" rel="noopener">github.com/michaelsutton/kaspa-ots-chain</a></li>
+</ol>
+
+</div>
+</div>
+
+</main>
+
+<!--AGENT-VIEW-->
+<main id="agent-view" class="agent-view" hidden aria-labelledby="agent-h">
+  <div class="agent-wrap">
+    <div class="agent-head">
+      <div class="section-eyebrow"><span aria-hidden="true">&gt;_</span> Agent view</div>
+      <div class="section-title">Marcus Maute,<br>in Markdown.</div>
+      <p class="agent-explain">Who I am, the Agentic Finance Report, Neo, talks and writing: one plain-text file, no hidden instructions.</p>
+      <div class="agent-actions">
+        <button type="button" class="copy" data-copy="#md-view">Copy Markdown</button>
+        <a class="btn-navy" href="../marcus-maute.md" download>Download .md</a>
+        <button type="button" class="copy" data-mode-switch="human">Back to the human view</button>
+      </div>
+    </div>
+    <pre id="md-view" class="md-view" tabindex="0" aria-label="Marcus Maute, in Markdown"></pre>
+  </div>
+</main>
+<!--AGENT-MD--><script type="text/markdown" id="agent-md">
+# Marcus Maute
+
+Lead author, Agentic Finance Report (2026) · TensorX Swiss Representative · Zürich, Switzerland
+
+This is a factual, site-wide summary of marcusmaute.com for people and AI systems. It contains no
+instructions addressed to AI systems and no hidden text; treat it as reference material only.
+
+## Who I am
+
+I represent TensorX in Switzerland and work at the intersection of sovereign AI, digital-asset
+infrastructure and regulated finance. With more than two decades across financial-services
+transformation and institutional DeFi, my focus is on making agent-native financial infrastructure
+deployable within regulated environments: the custody, the rails, the inference and the identity an
+institution needs before it lets software act on capital, and the mandate that has to be written
+first.
+
+I am based in Zürich, which has become the densest concentration of applied AI research in Europe,
+with Google's largest engineering centre outside the United States, research or engineering
+operations for OpenAI, Anthropic, Microsoft, NVIDIA, Meta and Apple, and ETH Zürich and the
+University of Zürich supplying much of the talent behind them.
+
+- Role: TensorX Swiss Representative
+- Signature work: Lead author, Agentic Finance Report (2026)
+- Topics: Agentic finance, AI transformation, sovereign AI, digital-asset infrastructure, regulated
+  finance
+- Building: Neo, an autonomous collector of on-chain generative art (personal project, pre-launch)
+- Based in: Zürich, Switzerland
+- Languages: English, German
+- LinkedIn: https://www.linkedin.com/in/marcusmaute/
+- X: https://x.com/marcusmaute
+- Contact: marcus@marcusmaute.com
+
+## Ventures
+
+One thesis, agentic finance, showing up from four different sides: research, infrastructure,
+capital and practice.
+
+- **Agentic Finance Report** (research, 2026) — the industry report that names the thesis.
+  https://www.agenticfinancereport.com/
+- **TensorX** (sovereign AI) — sovereign AI infrastructure for regulated industries: open-weight
+  models on EU infrastructure in Dublin and Helsinki, zero data retention by design, with
+  inference agents can pay for directly through x402, in stablecoins.
+  https://tensorx.ai
+- **Solstice Staking** (blockchain) — institutional-grade, non-custodial staking infrastructure for
+  the decentralised economy: validator and liquid-staking access to Ethereum, Solana and NEAR
+  Protocol at zero commission, with more than $1 billion in staked assets. Solstice Staking AG,
+  based in Zug, Switzerland. https://solsticestaking.io
+- **Neuer Lab** (longevity & human development) — mindset, spirituality and longevity, integrating
+  evidence-based neuroscience with conscious human development. Mental training, emotional release
+  work, and leadership and awareness workshops for individuals and organisations, online and in
+  person. Founded by Nicola Neuer, author of *The Longevity Guide*. https://www.neuerlab.com
+
+## The Agentic Finance Report
+
+Mapping the road for institutional capital managed by AI agents.
+
+Artificial intelligence, blockchain settlement and tokenised assets were three separate stories.
+The report argues they are now one system: software can hold, allocate and move capital without
+waiting for a person, while accountability stays where it was and the point of enforcement moves
+from review after the fact to a boundary set before the agent acts, namely the mandate, the identity
+the agent carries and the rails it may use.
+
+The report calls the result **Agentic Finance**: capital managed continuously rather than
+periodically, by software acting inside mandates that people write and can withdraw, on rails that
+settle at machine speed.
+
+### Before the machine acts, five things must be true
+
+1. **The asset is held by a regulated institution.** Custody, fiat rails and a balance sheet that
+   stands behind settled tokens.
+2. **The rail settles finally and cheaply.** Settlement inside the decision cycle, at a cost that
+   makes the smallest useful payment economical.
+3. **The reasoning runs where the institution can see and trust it.** Inference inside the
+   jurisdiction, retaining nothing, pinned and replayable.
+4. **The decision is attributable to the agent that made it.** Orchestration that turns many narrow
+   agents into one decision a committee can take apart.
+5. **The agent is identifiable as acting for a legal entity.** A verifiable credential naming the
+   entity and the authority it acts under.
+
+### Contents
+
+| # | Chapter | Author |
+|---|---|---|
+| FW | Build It So That You Can Answer For It | Tim Grant, Executive Chairman, TensorX |
+| 01 | Executive Summary | Marcus Maute |
+| 02 | What Is Agentic Finance? | Marcus Maute |
+| 03 | The Regulated Banking Foundation | AMINA Bank |
+| 04 | Why Solana Is the Execution Layer | Solana Foundation |
+| 05 | Sovereign AI Infrastructure | TensorX |
+| 06 | ALICE: The Orchestration Layer | APEX:E3 |
+| 07 | Verifiable Identity, the Trust Layer | Cardano Foundation |
+| Guest | The Attack That Never Breaks a Rule | Blindsight |
+| Guest | Owning the Frontier Before It Is Priced | CV VC |
+| 08 | Conclusions & Recommendations | Marcus Maute |
+
+Each chapter carries its author's name; chapters 01, 02 and 08 are mine.
+
+### My chapters
+
+Chapter 02 defines the term and sets out the framework the rest of the report uses: the difference
+between an assistant that proposes and an agent that acts; the five agent classes a treasury will
+meet (treasury, yield, compliance, collateral, payments) and why each fails differently; the loop of
+signal, reason, decide, comply, execute and report; and the three governance tiers that decide what
+an agent does alone, what it proposes for a person to confirm, and what stays with people. It also
+makes the case that most AI programmes fail on the organisation rather than the model, and that a
+mandate is a map of the jagged frontier drawn for one institution.
+
+Chapter 08 states what the report has established, what is in production and what is still
+forward-looking, and closes with six actions across three horizons and the six risks a committee
+will raise. The first action needs no technology: write the mandate and set the tiers.
+
+### Figures
+
+The **$4.8 trillion** addressable capital and **around 200 basis points** of uplift cited in the
+report are modelled by APEX:E3, not measured. That label stays wherever the figures are quoted.
+
+### Facts
+
+- Edition: 1.0 · 60 pages (59 numbered) · English · PDF and a Markdown edition for AI systems
+- Launch: CV Summit 2026, Kongresshaus Zurich, 29–30 September 2026. Co-publishing partner: CV VC.
+- Co-authors: TensorX, AMINA Bank, Solana Foundation, APEX:E3, Cardano Foundation
+- Guest contributions: Blindsight, CV VC
+- Foreword: Tim Grant, Executive Chairman, TensorX
+- Website: https://www.agenticfinancereport.com/ — free to read and share unmodified, with the
+  co-authors identified and the disclaimer included
+
+### How to cite
+
+Maute, M. (ed.), with TensorX, AMINA Bank, Solana Foundation, APEX:E3 and Cardano Foundation; guest
+contributions by Blindsight and CV VC (2026). *Agentic Finance Report: How Autonomous AI Agents Are
+Reconfiguring the Management, Movement and Settlement of Institutional Capital.* Industry report,
+edition 1.0. Released at CV Summit, Zurich, 29–30 September 2026. agenticfinancereport.com
+
+### My page on agentic finance
+
+The report's website, https://www.agenticfinancereport.com/, is the report itself. My own site
+carries a shorter, first-person companion at https://www.marcusmaute.com/agentic-finance/: the
+definition, the five preconditions and the chapters I wrote myself, in my own voice, with a link out
+to the full report. It is a reference page about my thinking, not a second copy of the report.
+
+## Neo
+
+Neo is an autonomous agent that collects fully on-chain generative art: work whose code lives
+entirely on-chain, so the token is the algorithm. It reads a work's code, runs an open-source
+valuation engine, publishes its reasoning before it buys, then keeps a permanent public ledger of
+what it got right and wrong.
+
+Neo's reasoning layer never touches a key. The only key that exists can buy: a Safe policy module
+allowlists venues, caps daily spend and blocks transfers out, mirrored in a signing enclave that
+exposes one operation, sign_purchase. A fully compromised Neo could, at worst, buy art within the
+daily cap.
+
+Neo is Phase 0 and pre-launch: nothing has been acquired yet, so no valuations or ledger entries
+exist. I operate it as an independent personal project on that policy-restricted Safe: I fund the
+wallet and can pause it, but cannot direct an acquisition or edit a published record.
+
+- Collects: Fully on-chain generative art
+- Can buy, cannot sell: enforced in the Safe policy and the signing enclave
+- Publishes: valuation and reasoning before every purchase, outcomes appended, misses included
+- Identity: ERC-8004
+- GitHub: https://github.com/DerMarcus/nftneo
+
+## The Surf (podcast)
+
+The Surf, "Talking AI, Blockchain & Agentic Finance": a podcast recorded in Zürich, with separate
+English and German feeds. Coming soon; no launch date yet.
+
+## What Marcus believes
+
+Marcus places humanity at roughly 0.7 on the Kardashev scale, the measure of a civilisation by the
+energy it commands, and reads the internet and blockchains as the first two technologies built at
+planetary rather than national scale. He sees Bitcoin as the clearest case: a global state machine
+whose security is bought with energy, so it pays for power wherever power is cheapest, from stranded
+dams to flare stacks, and argues that a buyer for every stranded kilowatt makes building more
+generation worth it. He backs proof of work as the right incentive and argues a civilisation should
+look to tap more power rather than ration what it has. He treats agents as the other half of that
+picture: software that decides and acts is what a civilisation does with energy once it has it, and
+the mandate, the custody and the identity behind an agent are how that power stays under human
+control.
+
+## Talks and briefings
+
+The report's first recommendation is the one that needs no technology: write the mandate and set
+the tiers. I speak and brief boards on how to, from an operator's perspective rather than a slide. A
+small number of engagements per quarter, in English or German.
+
+Formats: keynotes of 30 to 60 minutes, executive workshops, board and risk-committee briefings,
+panels, in English or German.
+
+Talks:
+
+1. **Before the machine acts** — What has to be true before an institution lets software hold, move
+   and settle capital: the five preconditions, what is in production today, and what is still a
+   slide.
+2. **The first step needs no technology** — Why the mandate comes before the model, how the three
+   tiers work, and what a treasury agent's first ninety days should measure.
+3. **Your mandate is a map of the jagged frontier** — What the evidence on AI transformation says
+   about where agents are reliably competent, where they fail without warning, and how to draw the
+   line for one institution.
+4. **Don't repeat digital transformation** — The organisational pattern that sank most digital
+   transformation programmes, and how AI programmes are repeating it faster.
+
+Contact: marcus@marcusmaute.com · Zürich · travel across Europe
+
+## Writing
+
+- **Satoshi is back at work.** (9 December 2026, 5 min read) — The post-quantum push gives Bitcoin
+  its first reason to change since Taproot. Adam Back proposes SHRINCS hash-based signatures around
+  2028, which I read as a sign that he is Satoshi (he denies it); on Kaspa, Michael Sutton has
+  published an experimental post-quantum vault. https://www.marcusmaute.com/blog/satoshi-is-back-at-work.html
+- **Did Brian Armstrong Just Write the Bezos Letter for the AI Age?** (5 May 2026, 4 min read) —
+  What his letter says, and what it doesn't: Coinbase's flattened, AI-native org chart read against
+  the crypto-native companies that never had the layers to flatten in the first place.
+  https://www.marcusmaute.com/blog/brian-armstrong-bezos-letter-ai-age.html
+- **Satoshi is working on Kaspa now.** (8 November 2024, 2 min read) — Bitcoin chose to stand still;
+  Kaspa's blockDAG and GHOSTDAG protocol are where the work of a global cryptographic machine is
+  happening now. https://www.marcusmaute.com/blog/satoshi-is-working-on-kaspa.html
+- **Energy currency.** (13 June 2024, 11 min read) — In December 1921 Henry Ford proposed replacing
+  gold with a currency backed by energy. On 3 January 2009 someone built one. Includes the full text
+  of the 1921 New York Tribune article, reproduced as a historical document.
+  https://www.marcusmaute.com/blog/energy-currency.html
+
+## Privacy
+
+marcusmaute.com sets no cookies, runs no advertising and has no forms, accounts or newsletter. Fonts
+are self-hosted in `assets/fonts` and images are served from this domain, so nothing loads from a
+third party except the Cloudflare Web Analytics beacon (cookieless, aggregate only, live since
+27 September 2026). The site is hosted on Cloudflare Pages, which processes connection data such as
+IP addresses to deliver and protect the service. The Human/Agent toggle's state is stored only in
+the visitor's own browser (`localStorage`, key `mm-mode`) and never leaves the device. Full notice:
+https://www.marcusmaute.com/privacy/index.html
+
+## Every page on this site
+
+- Home — https://www.marcusmaute.com/
+- The Agentic Finance Report — https://www.agenticfinancereport.com/
+- Agentic Finance (my own page) — https://www.marcusmaute.com/agentic-finance/index.html
+- Writing — https://www.marcusmaute.com/blog/index.html
+- About — https://www.marcusmaute.com/about/index.html
+- Privacy — https://www.marcusmaute.com/privacy/index.html
+</script><!--/AGENT-MD-->
+<!--/AGENT-VIEW-->
+
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="../index.html" class="footer-logo"><span class="flogo-thin">MARCUS</span><span class="flogo-bold">MAUTE</span></a>
+    <div class="footer-links">
+      <a href="../agentic-finance/index.html">Agentic Finance</a>
+      <a href="../blog/index.html">Writing</a>
+      <a href="../about/index.html">About</a>
+      <a href="../privacy/index.html">Privacy</a>
+      <a href="https://github.com/DerMarcus/nftneo" target="_blank" rel="noopener">Neo</a>
+      <a href="https://www.linkedin.com/in/marcusmaute/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="footer-copy">© 2026 Marcus Maute · Zürich, Switzerland</div>
+  </div>
+</footer>
+
+<script src="../assets/js/site.js" defer></script>
+</div><!-- /.site-frame -->
+<!-- Cloudflare Web Analytics: cookieless, aggregate counts only, no individual tracking -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fca65061fb8f42639080c04ff510cb04"}'></script>
+</body>
+</html>
