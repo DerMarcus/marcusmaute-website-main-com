@@ -84,6 +84,23 @@ body {
   --article-accent-text: #8a4b00;               /* 6.80:1 on white, 6.25:1 on #fdf4ea */
 }
 
+/* Glaser 1561: the band is the blue of the woodcut's tubes and balls, with
+   dark ink. --article-soft solved at 85% (5.03:1 on #7da3bd). */
+.theme-glaser {
+  --article-bg:          var(--glaser-accent);  /* #7da3bd */
+  --article-ink:         #101c28;               /* 6.44:1 on #7da3bd */
+  --article-soft:        rgba(16,28,40,0.85);   /* 5.03:1 on #7da3bd */
+  --article-divider:     rgba(16,28,40,0.4);
+  --article-meta-line:   rgba(16,28,40,0.22);
+  --article-rule:        #101c28;
+  --article-tag-bg:      #101c28;
+  --article-tag-text:    var(--glaser-accent);  /* 6.44:1 on #101c28 */
+  --article-page-bg:     #f2f6f9;
+  --article-accent:      var(--glaser-accent);  /* #7da3bd */
+  --article-accent-text: #2f5875;               /* 7.57:1 on white, 6.97:1 on #f2f6f9 */
+}
+
+
 
 .article-header {
   background: var(--article-bg);

@@ -536,6 +536,21 @@ on-chain transparency for agentic transactions." was cut from the body (it sat b
 site (Solstice Staking's own venture card, which names the company but not USX, is unaffected and
 stays).
 
+**`blog/where-it-was-raining-1561.html`, "Where it was raining in Europe on 24 April 1561"**, dated
+**19 December 2026**, category "AI & history", `.theme-glaser`. From the owner's own HTML/Markdown
+draft (`~/Downloads/Where it was raining in Europe on 24 April 1561.*`), with an AI-and-history frame
+added at the top and bottom on his brief. Corrected against recalculation and the cited sources, so
+**don't restore the draft's versions**: the 0° and 2° sight lines end beyond Prague and north of Plzeň
+(the draft said western Bohemia and Cheb/Karlovy Vary); Weinsberg is 135 km away (was 150); "many
+witnesses" (was "hundreds"); Haller's diary was printed in full by Rudolf Wolf, 1872–1885, per
+Pfister et al. 1999 (the draft called it not openly searchable); the halo reading is presented as the
+most likely one, without the draft's claim that historians treat it as settled. Haller's entries for
+April 1561 have **not** been read; they could decide between scenarios A and B. The broadsheet
+transcription is a verbatim historical source, don't edit it. Images in `assets/img/blog/1561/`
+(woodcut, 38 text-line strips, lazy-loaded inside two `<details>`); the two maps are inline SVG.
+It is the blog's featured card; "Satoshi is working on Kaspa now." left the home page's three-card
+grid for it.
+
 **`blog/satoshi-is-back-at-work.html`, "Satoshi is back at work."**, dated **9 December 2026**,
 category "Bitcoin & post-quantum", `.theme-bitcoin` (Bitcoin orange `#f7931a` band, dark ink, see
 "Per-article colour themes"). Written by Claude on the owner's brief (not his verbatim text, so the
@@ -659,6 +674,7 @@ theme, only new colours.
 | `.theme-energy` | Energy currency. | `#eadfc8` (aged paper, not solid amber — see below) | `#1b130a` (near-black ink) | `#7a4e0a` (dark amber) | `#1b130a` / `#e8a317` | `#f3ebdd` |
 | `.theme-armstrong` | Did Brian Armstrong... | `#0052ff` (Coinbase blue, full strength) | `#ffffff` | `#ffffff` | `#ffffff` / `#0052ff` | `#eaf1ff` |
 | `.theme-bitcoin` | Satoshi is back at work. | `#f7931a` (Bitcoin orange, full strength) | `#1a1206` | `#1a1206` | `#1a1206` / `#f7931a` | `#fdf4ea` |
+| `.theme-glaser` | Where it was raining in Europe on 24 April 1561 | `#7da3bd` (the woodcut's blue) | `#101c28` | `#101c28` | `#101c28` / `#7da3bd` | `#f2f6f9` |
 
 `--article-accent`/`--article-accent-text` (the body-area tokens, unchanged by the header rework):
 Kaspa `#70c7ba`/`#176055`, energy `#e8a317`/`#7a4e0a`, Armstrong `#0052ff`/`#0052ff`.
