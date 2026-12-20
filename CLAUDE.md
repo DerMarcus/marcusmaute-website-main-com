@@ -546,7 +546,12 @@ witnesses" (was "hundreds"); Haller's diary was printed in full by Rudolf Wolf, 
 Pfister et al. 1999 (the draft called it not openly searchable); the halo reading is presented as the
 most likely one, without the draft's claim that historians treat it as settled. Haller's entries for
 April 1561 have **not** been read; they could decide between scenarios A and B. The broadsheet
-transcription is a verbatim historical source, don't edit it. Images in `assets/img/blog/1561/`
+transcription is a verbatim historical source, don't edit it. **Revised 20 December 2026:** the two red
+strokes are read as the upper halves of the 22° and 46° rings (the first version named the upper tangent
+arc, which at low sun opens upwards, the wrong way; don't restore it); the cloud veil also covered
+Nuremberg; the many coloured balls are marked as unexplained; a section on April 1561 in the climate
+reconstructions leans towards scenario B, as a lean only. `halo-reconstruction.webp` is AI-generated
+(GPT Astra) over a calculated halo: keep the caption saying so. Images in `assets/img/blog/1561/`
 (woodcut, 38 text-line strips, lazy-loaded inside two `<details>`); the two maps are inline SVG.
 It is the blog's featured card; "Satoshi is working on Kaspa now." left the home page's three-card
 grid for it.
