@@ -21,7 +21,7 @@
   "headline": "Satoshi is back at work.",
   "description": "The quantum question has given Bitcoin a reason to move for the first time since Taproot, and Adam Back is the one drawing the plan. Meanwhile Kaspa already has a working post-quantum vault.",
   "datePublished": "2026-12-09",
-  "dateModified": "2026-12-09",
+  "dateModified": "2026-12-20",
   "author": { "@type": "Person", "name": "Marcus Maute", "url": "https://www.marcusmaute.com/" },
   "publisher": { "@type": "Person", "name": "Marcus Maute" },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.marcusmaute.com/blog/satoshi-is-back-at-work.html" },
@@ -44,6 +44,14 @@
   font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 600;
   letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin-top: 10px;
 }
+.gaps { margin: 28px 0 36px; }
+.gaps-scroll { overflow-x: auto; background: #fff; border: 1px solid var(--border); border-radius: var(--r); }
+.gaps-in { min-width: 600px; padding: 22px 24px 24px; }
+.gaps-in img { display: block; width: 100%; height: auto; }
+.gaps-head { font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 600; line-height: 1.3; color: var(--navy); margin: 20px 0 8px; }
+.gaps-head:first-child { margin-top: 0; }
+.gaps-l { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.9; color: #111; white-space: pre; }
+.gaps-l mark { background: #fbc98c; color: inherit; padding: 3px 0; }
 .closing-line {
   border-left: 4px solid var(--article-accent);
   background: var(--bg);
@@ -109,7 +117,7 @@
     <div class="article-meta">
       <div class="article-meta-item"><strong>Marcus Maute</strong></div>
       <div class="article-meta-item"><strong>9 December 2026</strong></div>
-      <div class="article-meta-item"><strong>5 min</strong> read</div>
+      <div class="article-meta-item"><strong>7 min</strong> read</div>
     </div>
   </div>
 </div>
@@ -150,7 +158,7 @@
 
 <p>Adam Back invented Hashcash in 1997, the proof-of-work scheme the Bitcoin white paper cites. He was one of the first people Satoshi wrote to, in August 2008, before the paper was public. In April 2026 John Carreyrou's New York Times investigation argued he is the most likely person behind the name.<sup class="fn"><a href="#src4">[4]</a></sup> Back denied it, and put the parallels down to coincidence and confirmation bias. He has every right to. I am offering a reading, not proof.</p>
 
-<p>My reading rests on what he does rather than how he writes.</p>
+<p>My reading starts with what he does. How he writes comes second.</p>
 
 <p>In 2010, on the Bitcoin forum, Satoshi described what to do if the cryptography ever weakened: if it fails gradually, move to something new in an orderly way; if it breaks suddenly, agree on the honest history and carry on from there. That is the plan now on the table. Opt-in, orderly, the old curve retired only once the new path exists.</p>
 
@@ -158,11 +166,48 @@
 
 <p>And there is the timing. For years Back has said the quantum threat is decades away, and on 7 December he mocked chains selling the fear: "PQ/AI risk, buy my shitcoin."<sup class="fn"><a href="#src5">[5]</a></sup> Yet he is the one who put a year on the replacement. That is how a founder behaves: no panic, no marketing, and a fix for the foundation when nobody else can agree on one.</p>
 
+<h2>Two spaces after every full stop</h2>
+
+<p>Then there is a small thing you can check yourself. Open the Bitcoin white paper and look at the gaps between the sentences. There are two spaces after each full stop, a habit from the typewriter age that most people have since dropped. Adam Back types the same way.</p>
+
+<figure class="gaps">
+<div class="gaps-scroll" tabindex="0" role="group" aria-label="Lines from the Bitcoin white paper and from Adam Back, with the gaps between sentences marked">
+<div class="gaps-in">
+<div class="gaps-head">Bitcoin white paper</div>
+<img src="../assets/img/blog/bitcoin-whitepaper-two-spaces.webp" width="1611" height="578" loading="lazy" alt="Nine lines cut from the original Bitcoin white paper, beginning with the abstract. The double space after each full stop is marked in orange.">
+<div class="gaps-head">Adam Back, Eternity USENET article in Phrack (1997)</div>
+<div class="gaps-l">Information wants to be free.<mark>  </mark>Censorship sucks.<mark>  </mark>Having your account yanked</div>
+<div class="gaps-l">to speak anonymously.<mark>  </mark>Anonymous speech is required for truly free speech.</div>
+<div class="gaps-head">Adam Back, Hashcash Internet-Draft (June 2003)</div>
+<div class="gaps-l">Hashcash is a denial-of-service counter measure tool.<mark>  </mark>It's main</div>
+<div class="gaps-head">Adam Back, export-a-crypto-system timeline</div>
+<div class="gaps-l">gather together.<mark>  </mark>My part in the creation of this document is to</div>
+</div>
+</div>
+<figcaption class="sig-table-cap">Single lines from the original texts, gaps marked in orange</figcaption>
+</figure>
+
+<p>I used AI to count the spaces between sentences in the original files:<sup class="fn"><a href="#src6">[6]</a></sup> <sup class="fn"><a href="#src7">[7]</a></sup></p>
+
+<div class="sig-table-wrap">
+<table class="sig-table">
+  <thead><tr><th>Text</th><th>Two spaces</th><th>Gaps counted</th></tr></thead>
+  <tbody>
+    <tr><td>Bitcoin white paper</td><td>99%</td><td>83</td></tr>
+    <tr><td>Satoshi's list emails, 2008–09</td><td>99%</td><td>145</td></tr>
+    <tr><td>Back, cryptography list, 2001–14</td><td>98%</td><td>770</td></tr>
+    <tr><td>Back, Cypherpunks list, 1995–98</td><td>92%</td><td>5,463</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>The New York Times noticed the two spaces too.<sup class="fn"><a href="#src8">[8]</a></sup> On its own the habit settles nothing: about one in four regular writers on the cryptography list typed this way nearly every time. The papers Back set in LaTeX show single gaps, because LaTeX ignores how many spaces the author typed. It narrows the field, and he is still in it. And once you have seen the gaps, you cannot unsee them.</p>
+
 <h2>On Kaspa, the work never stopped</h2>
 
 <p>Back's jab at altcoins is fair against marketing. It misses Kaspa, which answered with code.</p>
 
-<p>Kaspa's Toccata hard fork activated on 30 June 2026 and put covenants and zero-knowledge verification on the base layer, the covenants Bitcoin has debated for years.<sup class="fn"><a href="#src6">[6]</a></sup> Michael Sutton, one of Kaspa's core developers, has now used them to publish the Kaspa One-Time Signature Chain, an experimental post-quantum vault.<sup class="fn"><a href="#src7">[7]</a></sup></p>
+<p>Kaspa's Toccata hard fork activated on 30 June 2026 and put covenants and zero-knowledge verification on the base layer, the covenants Bitcoin has debated for years.<sup class="fn"><a href="#src9">[9]</a></sup> Michael Sutton, one of Kaspa's core developers, has now used them to publish the Kaspa One-Time Signature Chain, an experimental post-quantum vault.<sup class="fn"><a href="#src10">[10]</a></sup></p>
 
 <ul>
 <li><strong>Hash-based.</strong> Each payment carries a 2,080-byte signature built on BLAKE3. Forging one would mean breaking the hash function.</li>
@@ -193,8 +238,11 @@
 <li id="src3">The Crypto Times, 'Adam Back eyes 2028 Bitcoin upgrade with quantum-safe SHRINCS', 8 December 2026. <a href="https://www.cryptotimes.io/2026/12/08/adam-back-eyes-2028-bitcoin-upgrade-with-quantum-safe-shrincs/" target="_blank" rel="noopener">cryptotimes.io</a></li>
 <li id="src4">CoinDesk, 'Adam Back denies he's Satoshi Nakamoto after NYT report', 8 April 2026. <a href="https://www.coindesk.com/markets/2026/04/08/adam-back-denies-he-s-satoshi-nakamoto-after-nyt-report-claims-he-s-bitcoin-s-creator" target="_blank" rel="noopener">coindesk.com</a></li>
 <li id="src5">crypto.news, 'Adam Back slams altcoins for exploiting AI and quantum fears', December 2026. <a href="https://crypto.news/adam-back-slams-altcoins-bitcoin-quantum-ai-fears/" target="_blank" rel="noopener">crypto.news</a></li>
-<li id="src6">M. Sutton, 'Kaspa Covenants++ "Toccata" hard-fork outlook'. <a href="https://medium.com/@michaelsuttonil/kaspa-covenants-toccata-hard-fork-outlook-a4d81a40900c" target="_blank" rel="noopener">medium.com</a></li>
-<li id="src7">M. Sutton, Kaspa OTS Chain (KOC), experimental. <a href="https://github.com/michaelsutton/kaspa-ots-chain" target="_blank" rel="noopener">github.com/michaelsutton/kaspa-ots-chain</a></li>
+<li id="src6">S. Nakamoto, 'Bitcoin: A Peer-to-Peer Electronic Cash System'. <a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener">bitcoin.org</a></li>
+<li id="src7">Own count, December 2026, from the public archives of the <a href="https://www.metzdowd.com/pipermail/cryptography/" target="_blank" rel="noopener">cryptography</a> and <a href="https://github.com/Famicoman/cypherpunks-mailing-list-archives" target="_blank" rel="noopener">Cypherpunks</a> mailing lists, with quoted lines removed where marked. Regular writers are the 239 people with at least 50 sentence gaps on the cryptography list, 2001–14; 61 of them used two spaces at least 90% of the time. Back's lines: <a href="http://www.cypherspace.org/adam/eternity/phrack.html" target="_blank" rel="noopener">Phrack 51</a>, <a href="http://www.hashcash.org/papers/draft-hashcash.txt" target="_blank" rel="noopener">Hashcash draft</a>, <a href="http://www.cypherspace.org/adam/timeline/" target="_blank" rel="noopener">timeline</a>.</li>
+<li id="src8">J. Carreyrou, 'My quest to solve Bitcoin's great mystery', The New York Times, April 2026, republished by <a href="https://triblive.com/news/world/my-quest-to-solve-bitcoins-great-mystery" target="_blank" rel="noopener">triblive.com</a></li>
+<li id="src9">M. Sutton, 'Kaspa Covenants++ "Toccata" hard-fork outlook'. <a href="https://medium.com/@michaelsuttonil/kaspa-covenants-toccata-hard-fork-outlook-a4d81a40900c" target="_blank" rel="noopener">medium.com</a></li>
+<li id="src10">M. Sutton, Kaspa OTS Chain (KOC), experimental. <a href="https://github.com/michaelsutton/kaspa-ots-chain" target="_blank" rel="noopener">github.com/michaelsutton/kaspa-ots-chain</a></li>
 </ol>
 
 </div>
@@ -429,7 +477,7 @@ Contact: marcus@marcusmaute.com · Zürich · travel across Europe
   Hans Glaser's 1561 Nuremberg broadsheet as a weather report: the calendar and the sunrise, a
   probable halo display, where the ice cloud lay, and two scenarios for the rain. Includes the full
   text of the broadsheet, transcribed line by line. https://www.marcusmaute.com/blog/where-it-was-raining-1561.html
-- **Satoshi is back at work.** (9 December 2026, 5 min read) — The post-quantum push gives Bitcoin
+- **Satoshi is back at work.** (9 December 2026, 7 min read) — The post-quantum push gives Bitcoin
   its first reason to change since Taproot. Adam Back proposes SHRINCS hash-based signatures around
   2028, which I read as a sign that he is Satoshi (he denies it); on Kaspa, Michael Sutton has
   published an experimental post-quantum vault. https://www.marcusmaute.com/blog/satoshi-is-back-at-work.html

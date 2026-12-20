@@ -559,7 +559,11 @@ site's content rules apply). A sequel to the Kaspa article: the December 2026 po
 post) read as a sign that Back is Satoshi, **framed explicitly as the owner's reading, with Back's
 denial and the April 2026 NYT/Carreyrou investigation stated** — keep both if the copy is edited;
 then Michael Sutton's experimental Kaspa post-quantum vault (KOC: 2,080-byte BLAKE3 signatures, no
-hard fork, unaudited). Seven numbered sources at the foot. It replaced `energy-currency.html` on the
+hard fork, unaudited). Ten numbered sources at the foot. **"Two spaces after every full stop"** (added
+20 December 2026): white paper strips (`assets/img/blog/bitcoin-whitepaper-two-spaces.webp`) above
+lines by Back, plus our own count. Keep its limits in the copy (about one in four regular writers on
+the list shared the habit; his typeset papers show single gaps); don't claim the habit is British or
+academic, and no typewritten paper by him was found. It replaced `energy-currency.html` on the
 home page's three-card Writing grid (still listed on `blog/index.html`) and is now the blog's
 featured card. LinkedIn/X versions were drafted outside the repo.
 
